@@ -1,0 +1,11 @@
+{
+    "ownerId": null,
+    "admins": [],
+    "supports": [],
+    "botPrice": 10000,
+    "trialDays": 7,
+    "referralBonus": 1000,
+    "dailyBonus": 500,
+    "cards": [],
+    "subChannels": []
+  }
